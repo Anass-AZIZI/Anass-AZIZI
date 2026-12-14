@@ -14,7 +14,7 @@
 
 ### 🧑‍💻 About Me
 - 🎓 **4th-Year Data Engineering Student** focused on building reliable, automated data pipelines and reproducible analytics infrastructure.
-- 🔭 Currently looking for **Data Engineering Internships** where I can contribute to ETL/ELT pipelines, data modeling, and containerized data workflows.
+- 🔭 Focused on **ETL/ELT pipelines, Medallion lakehouse architecture, data modeling, and containerized data workflows**.
 - 🛠️ Core strengths: **Python**, **SQL**, **Docker**, **Terraform**, and **GitHub Actions (CI/CD)**.
 
 ---
@@ -33,10 +33,12 @@
 
 ### 🚀 Featured Projects
 
-1. **[ELT E-Commerce Data Pipeline](https://github.com/Anass-AZIZI/ecommerce-elt-pipeline)**
+1. **[Modern Data Platform (Medallion Architecture)](https://github.com/Anass-AZIZI/modern-data-platform)**
+   - End-to-end Bronze → Silver → Gold lakehouse pipeline using Python, DuckDB, Parquet, PostgreSQL, Docker Compose, Terraform IaC, and GitHub Actions CI.
+2. **[ELT E-Commerce Data Pipeline](https://github.com/Anass-AZIZI/ecommerce-elt-pipeline)**
    - End-to-end containerized ELT pipeline ingesting raw e-commerce data into PostgreSQL, transforming it into a star-schema warehouse with SQL, and validating data quality with `pytest` + GitHub Actions CI.
-2. **[API-to-DuckDB Automated Ingestion](https://github.com/Anass-AZIZI/api-duckdb-pipeline)**
-   - Lightweight Python ingestion pipeline fetching REST API data, storing partitioned Parquet files, querying with DuckDB, and packaged with Docker + Terraform/CI-CD.
+3. **[API-to-DuckDB Automated Ingestion](https://github.com/Anass-AZIZI/api-duckdb-pipeline)**
+   - Lightweight Python ingestion pipeline fetching REST API data, storing partitioned Parquet files, querying with DuckDB, and packaged with Docker + CI/CD.
 
 ---
 
